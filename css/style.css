@@ -1279,11 +1279,31 @@ button {
 
 .copy-email-btn:hover {
   background: currentColor;
-  color: #00000000; /* подстрой под свой цвет фона */
+  background: #00668579; /* подстрой под свой цвет фона */
 }
 
 .copy-email-btn.copied {
   background: #00668579;
   border-color: #bbf1ff77;
   color: #000000;
+}
+
+.arrow-icon {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.arrow-icon svg {
+  display: block;
+}
+
+.project-arrow {
+  display: grid;
+  place-items: center;
+}
+
+.project-arrow svg {
+  display: block;
 }
