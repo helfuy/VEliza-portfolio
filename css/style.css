@@ -202,7 +202,7 @@ button {
 }
 
 .button-dark {
-  background: var(--ink);
+  background: var(--blue);
   color: white;
 }
 
